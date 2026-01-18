@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PEC3 - Índice</title>
+  <link rel="stylesheet" href="./assets/styles/tailwind.css">
+</head>
+
+<body class="text-white">
+  <include src="./views/header.html"></include>
+
+  <main class="container-page py-12">
+    <section class="mb-10">
+      <h1 class="section-title">PEC3 — Utility-first con Tailwind</h1>
+      <p class="lead">Acceso rápido a las páginas rehechas con Tailwind.</p>
+    </section>
+
+    <div class="grid gap-6 sm:grid-cols-2 items-stretch">
+      <a class="card p-6 hover:ring-white/20 transition flex flex-col h-full
+                 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent" href="./ponentes.html">
+        <h2 class="text-xl font-semibold">Ponentes</h2>
+        <p class="mt-2 text-white/75">Reescritura utility-first de la página de ponentes.</p>
+        <div class="flex-1"></div>
+        <span class="mt-4 inline-block btn-primary self-start">Abrir</span>
+      </a>
+
+      <a class="card p-6 hover:ring-white/20 transition flex flex-col h-full
+                 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent" href="./articulo.html">
+        <h2 class="text-xl font-semibold">Artículo</h2>
+        <p class="mt-2 text-white/75">Reescritura utility-first de la página de artículo.</p>
+        <div class="flex-1"></div>
+        <span class="mt-4 inline-block btn-primary self-start">Abrir</span>
+      </a>
+
+      <a class="card p-6 hover:ring-white/20 transition flex flex-col h-full sm:col-span-2
+                 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent" href="./ia.html">
+        <h2 class="text-xl font-semibold">Página generada por IA</h2>
+        <p class="mt-2 text-white/75">Basada en Figma, con análisis de prompts y errores.</p>
+        <div class="flex-1"></div>
+        <span class="mt-4 inline-block btn-primary self-start">Abrir</span>
+      </a>
+    </div>
+  </main>
+
+  <include src="./views/footer.html"></include>
+</body>
+
+</html>

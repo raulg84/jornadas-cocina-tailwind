@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ponentes</title>
+    <link rel="stylesheet" href="./assets/styles/tailwind.css">
+</head>
+
+<body class="text-white">
+    <include src="./views/header.html"></include>
+
+    <main class="container-page py-12 min-h-[70vh]">
+        <include src="./views/section-header.html"></include>
+
+        <section aria-label="Filtros de ponentes" class="mb-8">
+            <div class="flex flex-wrap gap-3 rounded-xl bg-surface/40 p-3 ring-1 ring-white/10">
+                <button class="rounded-full px-4 py-2 text-sm bg-white/10 ring-1 ring-white/10 text-white
+                   hover:ring-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    type="button">
+                    Todos
+                </button>
+
+                <button
+                    class="rounded-full px-4 py-2 text-sm ring-1 ring-white/10 text-white/80
+                   hover:text-white hover:ring-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    type="button">
+                    Cocina de cuchara
+                </button>
+
+                <button
+                    class="rounded-full px-4 py-2 text-sm ring-1 ring-white/10 text-white/80
+                   hover:text-white hover:ring-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    type="button">
+                    Pan y masas
+                </button>
+
+                <button
+                    class="rounded-full px-4 py-2 text-sm ring-1 ring-white/10 text-white/80
+                   hover:text-white hover:ring-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                    type="button">
+                    Dulces tradicionales
+                </button>
+            </div>
+        </section>
+
+        <!-- Grid de ponentes -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 items-stretch">
+            <include src="./views/ponente-card-1.html"></include>
+            <include src="./views/ponente-card-2.html"></include>
+            <include src="./views/ponente-card-3.html"></include>
+            <include src="./views/ponente-card-4.html"></include>
+            <include src="./views/ponente-card-5.html"></include>
+            <include src="./views/ponente-card-6.html"></include>
+        </section>
+    </main>
+
+    <include src="./views/footer.html"></include>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contestants (IA)</title>
+  <link rel="stylesheet" href="./assets/styles/tailwind.css">
+</head>
+
+<body class="text-white">
+  <header class="bg-bg/80 backdrop-blur ring-1 ring-white/10">
+    <nav class="container-page py-4 flex items-center justify-between">
+      <a href="./index.html" class="font-semibold text-white">Cooking contest 2024 edition</a>
+
+      <ul class="hidden md:flex items-center gap-8 text-sm text-white/80">
+        <li><a class="hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded" href="#">Home</a></li>
+        <li><a class="hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded" href="#">The contest</a></li>
+        <li><a class="hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded" href="#">Recipes</a></li>
+        <li>
+          <a class="px-3 py-1 rounded-full bg-white/10 text-white ring-1 ring-white/10"
+             aria-current="page" href="#">
+            Contestants
+          </a>
+        </li>
+      </ul>
+
+      <button
+        class="md:hidden inline-flex items-center rounded-lg p-2 ring-1 ring-white/10 text-white/80
+               focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+        aria-label="Abrir menú"
+        type="button"
+      >
+        ☰
+      </button>
+    </nav>
+  </header>
+
+  <main class="container-page py-12">
+    <section class="text-center">
+      <h1 class="section-title text-4xl sm:text-5xl font-extrabold tracking-tight">
+        Contestants
+      </h1>
+      <p class="mt-3 text-white/70">
+        This section describes the recipes of the best contestants
+      </p>
+    </section>
+
+    <section class="mt-10">
+      <img
+        class="w-full h-64 sm:h-80 md:h-96 rounded-xl ring-1 ring-white/10 object-cover"
+        src="./assets/images/logo-jornadas.png"
+        alt="Food table scene"
+        loading="lazy"
+      >
+    </section>
+
+    <section class="mt-12">
+      <h2 class="text-2xl font-bold text-white">The recipes</h2>
+      <p class="mt-1 text-white/70">These are the recipes of the best contestants</p>
+
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+        <article class="card p-6 flex flex-col h-full">
+          <h3 class="font-semibold text-white">Cajun seafood pasta</h3>
+
+          <div class="mt-4 flex items-center gap-3">
+            <div class="h-8 w-8 rounded-full bg-white/10 ring-1 ring-white/10" aria-hidden="true"></div>
+            <p class="text-sm text-white/80 font-medium">John Cooper</p>
+          </div>
+
+          <p class="mt-3 text-sm text-white/70 leading-6">
+            This Cajun seafood pasta recipe is a hot one, but delicious!
+          </p>
+
+          <div class="flex-1"></div>
+        </article>
+
+        <article class="card p-6 flex flex-col h-full">
+          <h3 class="font-semibold text-white">Cedar planked salmon</h3>
+
+          <div class="mt-4 flex items-center gap-3">
+            <div class="h-8 w-8 rounded-full bg-white/10 ring-1 ring-white/10" aria-hidden="true"></div>
+            <p class="text-sm text-white/80 font-medium">Marta Alonso</p>
+          </div>
+
+          <p class="mt-3 text-sm text-white/70 leading-6">
+            Salmon reaches its full potential when it's grilled on top of a cedar plank.
+          </p>
+
+          <div class="flex-1"></div>
+        </article>
+
+        <article class="card p-6 flex flex-col h-full">
+          <h3 class="font-semibold text-white">Poulet au vinaigre</h3>
+
+          <div class="mt-4 flex items-center gap-3">
+            <div class="h-8 w-8 rounded-full bg-white/10 ring-1 ring-white/10" aria-hidden="true"></div>
+            <p class="text-sm text-white/80 font-medium">Mary Ann Stones</p>
+          </div>
+
+          <p class="mt-3 text-sm text-white/70 leading-6">
+            Irresistible chicken, cooked with vinegar.
+          </p>
+
+          <div class="flex-1"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-14 py-10 ring-1 ring-white/10">
+    <div class="container-page">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-10">
+        <div>
+          <h3 class="text-sm font-semibold text-white">Recipes</h3>
+          <ul class="mt-3 space-y-2 text-sm text-white/70">
+            <li><a class="hover:text-white" href="#">Cajun seafood pasta</a></li>
+            <li><a class="hover:text-white" href="#">Cedar planked salmon</a></li>
+            <li><a class="hover:text-white" href="#">Poulet au vinaigre</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-semibold text-white">Contestants</h3>
+          <ul class="mt-3 space-y-2 text-sm text-white/70">
+            <li><a class="hover:text-white" href="#">John Cooper</a></li>
+            <li><a class="hover:text-white" href="#">Marta Alonso</a></li>
+            <li><a class="hover:text-white" href="#">Mary Ann Stones</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-semibold text-white">Contest editions</h3>
+          <ul class="mt-3 space-y-2 text-sm text-white/70">
+            <li><a class="hover:text-white" href="#">2024</a></li>
+            <li><a class="hover:text-white" href="#">2023</a></li>
+            <li><a class="hover:text-white" href="#">2022</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="mt-10 text-xs text-white/60">&copy; Cooking contest 2024 edition</p>
+    </div>
+  </footer>
+</body>
+</html>
